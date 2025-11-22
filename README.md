@@ -1,16 +1,36 @@
-# React + Vite
+# 🧠 3D Body Organ Mapping (Single Body Visualization)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Demo → **https://3d-body-organs-mapping-insingle-bod.vercel.app/**  
 
-Currently, two official plugins are available:
+This project is a **React-based medical visualization tool** that maps patient conditions (symptoms/diseases) to **affected organs**, and highlights those organs on a **single 3D anatomical body image**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The tool is designed for:
 
-## React Compiler
+- Healthcare applications  
+- Diagnostic assistants  
+- Research UI prototypes  
+- Medical learning tools  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Each patient has a list of conditions → conditions map to organs → organs highlight on the same body model.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Features
+
+- Single **3D anatomical body image** for all patients  
+- Accurate organ hotspot mapping using percentage coordinates  
+- Supports **multiple affected organs** at once  
+- Patient selector panel  
+- Condition → Organ mapping engine  
+- Smooth UI with labeled active organ indicators  
+- Works in all screen sizes (responsive)
+
+---
+
+## 🖼️ Body Image (Used for Mapping)
+
+> Replace the image below with your own (recommended size square 768x768 or similar).
+
+<img width="1024" height="1024" alt="body" src="https://github.com/user-attachments/assets/bf008a3c-774e-4a59-852e-753bebd5321b" />
+
+
