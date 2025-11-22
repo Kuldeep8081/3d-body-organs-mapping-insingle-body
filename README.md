@@ -29,7 +29,7 @@ Each patient has a list of conditions → conditions map to organs → organs hi
 
 ## 🖼️ Body Image (Used for Mapping)
 
-> Replace the image below with your own (recommended size square 768x768 or similar).
+recommended size square 768x768
 
 <img width="1024" height="1024" alt="body" src="https://github.com/user-attachments/assets/bf008a3c-774e-4a59-852e-753bebd5321b" />
 
